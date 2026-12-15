@@ -17,3 +17,19 @@ h3{font-size:1.05rem;margin:24px 0 4px}
 li{margin:6px 0}
 code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;padding-bottom:40px;color:var(--dim);font-size:.92rem}
+.hero{padding:24px 0 8px}
+.hero h1{font-size:2.4rem;letter-spacing:-.02em}
+.lead{font-size:1.12rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin:28px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tile strong{display:block}
+.tile span{color:var(--dim);font-size:.92rem}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 8px;scroll-margin-top:16px}
+.toc a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;font-size:.92rem}
+h2{scroll-margin-top:16px;padding-top:8px;border-top:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:12px 0;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:9px 14px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{color:var(--dim);font-weight:600}
+td:first-child{width:38%}
+@media(max-width:560px){.hero h1{font-size:1.8rem}td:first-child{width:auto}}

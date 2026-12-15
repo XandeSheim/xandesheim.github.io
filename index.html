@@ -3,18 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>XandeSheim</title>
-<meta name="description" content="Página do DockProductivity, dock, barra de menus e widgets para o Windows 11.">
+<title>DockProductivity: dock, barra de menus e widgets para o Windows 11</title>
+<meta name="description" content="DockProductivity troca a barra de tarefas do Windows 11 por um dock no estilo do macOS, com barra de menus, ilha dinâmica, widgets, lançador, conversor de arquivos e janelas em blocos.">
 <meta name="google-site-verification" content="w3uLVk2udpVOyFNZZYmYXRU3hF07qgusF0IUGKMtlbg">
 <link rel="icon" href="icone.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header>
+<a class="home" href="./"><img src="icone.png" alt="">DockProductivity</a>
+<nav><a href="#recursos">Recursos</a><a href="#requisitos">Requisitos</a><a href="dockproductivity-site/privacidade.html">Privacidade</a></nav>
+</header>
+
 <main>
-<h1>DockProductivity</h1>
-<p>Dock, barra de menus e widgets de produtividade para o Windows 11.</p>
-<p><a href="dockproductivity-site/">Conhecer o DockProductivity</a></p>
-<p><a href="dockproductivity-site/privacidade.html">Política de Privacidade</a> | <a href="dockproductivity-site/privacy.html" lang="en">Privacy Policy</a></p>
+<section class="hero">
+<h1>O Windows com dock, barra de menus e widgets</h1>
+<p class="lead">O DockProductivity troca a barra de tarefas do Windows 11 por um dock no estilo do macOS, coloca uma barra de menus no topo e traz widgets, lançador, conversor de arquivos e organização de janelas. Tudo num único programa leve, feito em Rust, sem nada extra para instalar.</p>
+<p class="dim">Disponível na Microsoft Store, com 7 dias de teste grátis.</p>
+</section>
+
+<div class="grid">
+<div class="tile"><strong>Dock</strong><span>Ampliação, pastas, prévias e divisórias</span></div>
+<div class="tile"><strong>Barra do topo</strong><span>18 módulos que você posiciona</span></div>
+<div class="tile"><strong>Ilha dinâmica</strong><span>Música com letra e avisos</span></div>
+<div class="tile"><strong>27 widgets</strong><span>No dock e na área de trabalho</span></div>
+<div class="tile"><strong>Lançador</strong><span>Apps, arquivos, contas e web</span></div>
+<div class="tile"><strong>Conversor</strong><span>Imagens, PDF, vídeo, áudio e Office</span></div>
+<div class="tile"><strong>Tails</strong><span>Janelas em blocos, 8 formas</span></div>
+<div class="tile"><strong>Modo jogo</strong><span>Sai do caminho e gasta o mínimo</span></div>
+</div>
+
+<nav class="toc" id="recursos" aria-label="Sumário">
+<a href="#dock">Dock</a><a href="#widgets-dock">Widgets do dock</a><a href="#barra">Barra do topo</a><a href="#central">Central de Controle</a><a href="#ilha">Ilha dinâmica</a><a href="#avisos">Notificações</a><a href="#widgets">Widgets da área de trabalho</a><a href="#google">Conta Google</a><a href="#lancador">Lançador</a><a href="#transferencia">Área de transferência</a><a href="#conversor">Conversor</a><a href="#tails">Tails</a><a href="#estilos">Estilos</a><a href="#jogo">Modo jogo</a><a href="#geral">Geral e backup</a><a href="#internet">Internet e privacidade</a><a href="#requisitos">Requisitos</a>
+</nav>
+
+<h2 id="dock">Dock</h2>
+<h3>Apps e janelas</h3>
+<ul>
+<li>Apps fixados e abertos, com um pontinho embaixo dos abertos.</li>
+<li>Ícones que se ampliam ao passar o mouse, de 1,1 a 3 vezes.</li>
+<li>O ícone pula quando o app pede atenção.</li>
+<li>Prévia ao vivo das janelas ao parar o mouse: clique para trazer, X ou botão do meio para fechar.</li>
+<li>A roda do mouse sobre um app com várias janelas passa de uma para outra.</li>
+<li>Arrastar um arquivo para o ícone de um app abre o arquivo com ele.</li>
+</ul>
+<h3>Organizar</h3>
+<ul>
+<li>Arraste para mudar de lugar, fixar ou desafixar; solte apps, atalhos e pastas do Explorador para fixar.</li>
+<li>Divisórias para separar grupos.</li>
+<li><strong>Pasta de ícones:</strong> vários apps num ícone só, como no macOS, organizável como no celular.</li>
+<li><strong>Pasta de arquivos:</strong> mostra uma pasta do PC, com cor à escolha.</li>
+<li><strong>Downloads e Lixeira</strong> sempre à mão; a Lixeira mostra se está cheia.</li>
+<li>Perfis do Chrome, Edge, Brave e Vivaldi como ícones separados; apps da web com ícone próprio.</li>
+</ul>
+<h3>Botão direito</h3>
+<p>Nova janela, fechar uma ou todas, executar como administrador, abrir o local do arquivo, criar atalho, trocar o ícone, mudar o programa que o ícone abre, mover para uma pasta e escolher os widgets do dock.</p>
+<h3>Opções</h3>
+<table>
+<tr><th>Opção</th><th>Escolhas</th></tr>
+<tr><td>Posição</td><td>Embaixo, Esquerda ou Direita</td></tr>
+<tr><td>Modo</td><td>Sempre exibir, Barra de tarefas (reserva o espaço) ou Ocultar automaticamente</td></tr>
+<tr><td>Monitores</td><td>Todos, o principal ou um escolhido</td></tr>
+<tr><td>Tamanho dos ícones</td><td>5 a 72 px</td></tr>
+<tr><td>Ampliação</td><td>Liga ou desliga, de 1,1 a 3 vezes</td></tr>
+<tr><td>Cantos, espaços e distância da tela</td><td>Ajuste fino de cada medida</td></tr>
+<tr><td>Downloads, Lixeira e prévias</td><td>Cada um liga ou desliga; a pasta de Downloads é escolhível</td></tr>
+</table>
+
+<h2 id="widgets-dock">Widgets do dock</h2>
+<p>Ficam no dock como se fossem apps e abrem um painel ao clicar.</p>
+<table>
+<tr><th>Widget</th><th>O que faz</th></tr>
+<tr><td>Tarefas</td><td>Lista com Enter para criar e um toque para concluir</td></tr>
+<tr><td>Anotações</td><td>Várias notas, com copiar, editar e apagar</td></tr>
+<tr><td>Quadro</td><td>Colunas A fazer, Aguardando e Concluído, com arrastar</td></tr>
+<tr><td>Pomodoro</td><td>Foco, pausa e pausa longa ajustáveis; o tempo aparece no ícone</td></tr>
+<tr><td>Beber água</td><td>Lembrete a cada 5 a 180 min, só no horário escolhido</td></tr>
+<tr><td>Notificações</td><td>As do Windows, com botões e resposta</td></tr>
+<tr><td>Central de Controle, Relógio, Bandeja, Clima, Uso do PC, Mídia e Tails</td><td>Os mesmos painéis da barra do topo, direto do dock</td></tr>
+</table>
+
+<h2 id="barra">Barra do topo</h2>
+<p>Uma barra de menus montada em módulos. Cada um liga ou desliga, vai para a esquerda, o centro ou a direita e muda de ordem.</p>
+<table>
+<tr><th>Módulo</th><th>O que mostra</th></tr>
+<tr><td>Áreas de trabalho</td><td>Um ponto por área virtual; clique, roda do mouse e + para criar</td></tr>
+<tr><td>CPU e RAM</td><td>Uso ao vivo e o painel Desempenho, com GPU e temperaturas</td></tr>
+<tr><td>Clima</td><td>Temperatura, próximas horas e 7 dias</td></tr>
+<tr><td>Relógio</td><td>Calendário do mês, eventos e notificações; crie e edite eventos ali</td></tr>
+<tr><td>Ilha dinâmica</td><td>O lugar da música e dos avisos</td></tr>
+<tr><td>Notificações</td><td>Ícones dos apps com aviso</td></tr>
+<tr><td>Bandeja</td><td>Ícones do sistema, coloridos ou em cinza, com os que ficam fixos à sua escolha</td></tr>
+<tr><td>Atualizações</td><td>Programas com versão nova pelo winget, atualizados um a um</td></tr>
+<tr><td>Acessórios conectados</td><td>Pendrives e discos com espaço livre, Abrir e Ejetar</td></tr>
+<tr><td>Bateria, Volume e Wi-Fi</td><td>Carga do notebook e de aparelhos Bluetooth, som e redes</td></tr>
+<tr><td>Uso do Claude, do Codex e do Antigravity</td><td>Quanto do limite do plano já foi usado</td></tr>
+<tr><td>Tails e Atualizar o DockProductivity</td><td>Atalhos para as duas funções</td></tr>
+<tr><td>Central de Controle</td><td>Veja abaixo; a roda do mouse muda o volume</td></tr>
+</table>
+<p>Também dá para escolher relógio em 24 horas, segundos e data, esconder a barra quando uma janela fica embaixo dela, usar em todos os monitores e mostrar a área de trabalho com um clique no canto direito.</p>
+
+<h2 id="central">Central de Controle</h2>
+<ul>
+<li>Wi-Fi ou cabo e Bluetooth, com conectar e desconectar.</li>
+<li>Não incomodar, Luz noturna, Projetar, Transmitir, Legendas e Acessibilidade.</li>
+<li>Brilho de cada monitor, separado, nos monitores que aceitam.</li>
+<li>Volume, saída de som e volume de cada app.</li>
+<li>Idioma do teclado e teclado virtual.</li>
+<li>Plano de energia, bloquear, suspender, sair, reiniciar e desligar.</li>
+<li>Botão Editar para esconder o que você não usa.</li>
+</ul>
+
+<h2 id="ilha">Ilha dinâmica</h2>
+<ul>
+<li>Com música tocando, mostra a capa e barrinhas em movimento.</li>
+<li>Com o mouse em cima, vira um player com capa, linha do tempo e controles.</li>
+<li><strong>Letra da música:</strong> no Spotify e no YouTube Music, a letra acompanha a música; clique num verso para ir até ele.</li>
+<li>As notificações saem dela, com botões e resposta.</li>
+<li>Formato notch ou pílula, com Liquid Glass, largura e cantos ajustáveis.</li>
+<li>Pode sair da tela do jogo e ir para outro monitor.</li>
+</ul>
+
+<h2 id="avisos">Notificações</h2>
+<p>Cada aviso desce no topo da tela com o ícone do app, o texto e os botões. Em apps de conversa, dá para responder ali mesmo. Há um "não incomodar" só do dock e a opção de esconder o conteúdo das mensagens.</p>
+
+<h2 id="widgets">Widgets da área de trabalho</h2>
+<p>Cartões no estilo do macOS, atrás das janelas. Arraste para mudar de lugar, alinhe todos na grade e use o botão direito para mais opções. Tudo se faz dentro do próprio widget.</p>
+<table>
+<tr><th>Widget</th><th>O que mostra</th></tr>
+<tr><td>Clima</td><td>Temperatura, condição e próximas horas</td></tr>
+<tr><td>Calendário</td><td>Mês e eventos</td></tr>
+<tr><td>Relógios mundiais</td><td>Seu horário e o de outras cidades</td></tr>
+<tr><td>Tarefas, Anotação e Quadro</td><td>As mesmas listas do dock, editáveis no widget</td></tr>
+<tr><td>Fotos</td><td>Fotos do PC e lembranças "Neste dia"</td></tr>
+<tr><td>Bateria dos fones e do notebook</td><td>Carga e estado</td></tr>
+<tr><td>Música</td><td>Capa, linha do tempo e controles</td></tr>
+<tr><td>Música, Podcasts e TV</td><td>O que está em alta no seu país</td></tr>
+<tr><td>Bolsa</td><td>Suas ações, com gráfico de 1 dia a 5 anos</td></tr>
+<tr><td>Tempo de Uso</td><td>Tempo em cada app, hoje e na semana</td></tr>
+<tr><td>Jogos</td><td>Lançamentos, indies e os seus da Steam, com nota e preço; marque o que já jogou</td></tr>
+</table>
+<h3>Aparência de cada widget</h3>
+<p>Tamanho, largura e altura em blocos, fundo (Original, Vidro, Cor, Degradê, Nenhum ou Cute), desfoque, cantos, borda, fonte, peso, itálico, tema claro ou escuro, cor do texto e de destaque, e quais partes aparecem. Vale para um widget ou para todos.</p>
+
+<h2 id="google">Conta Google</h2>
+<p>Opcional. Você entra pelo navegador, e o app não vê a sua senha. Cada parte liga ou desliga:</p>
+<ul>
+<li><strong>Google Agenda:</strong> ver, criar, mudar e apagar eventos pelo calendário do dock.</li>
+<li><strong>Google Tarefas:</strong> a lista do dock e a do Google ficam iguais.</li>
+<li><strong>Backup no Google Drive:</strong> automático, numa pasta que só o app vê, com restauração.</li>
+</ul>
+<p class="dim">O acesso à conta Google ainda está em análise pelo Google; até lá, o login pode mostrar um aviso. Sem conta, dá para usar uma agenda pelo link ICS, só para leitura.</p>
+
+<h2 id="lancador">Lançador</h2>
+<p>Abre com a tecla Windows, no estilo do Spotlight.</p>
+<ul>
+<li>Apps (os mais usados primeiro), configurações do Windows e ações de energia.</li>
+<li>Arquivos de todos os discos, com índice próprio ou o Everything.</li>
+<li>Filtros como <code>ext:pdf</code>, <code>"frase exata"</code>, <code>!palavra</code>, <code>a|b</code>, <code>*.jpg</code> e <code>folder:</code>.</li>
+<li>Contas (<code>12*(3+4)</code>) e conversões de comprimento, peso, volume, temperatura e velocidade.</li>
+<li>Pesquisa na web com <code>?</code> ou <code>g</code>, no Google, DuckDuckGo, Bing, Brave Search, Perplexity, ChatGPT ou YouTube.</li>
+<li>Botão direito para abrir como administrador, criar atalho ou fixar no dock; arraste itens para fora.</li>
+</ul>
+
+<h2 id="transferencia">Área de transferência</h2>
+<p>Win+V abre o histórico com busca: até 300 itens, entre textos, arquivos e até 40 imagens. Enter cola na janela em que você estava. O que o gerenciador de senhas marca como privado não é guardado.</p>
+
+<h2 id="conversor">Conversor de arquivos</h2>
+<p>Arraste arquivos segurando Ctrl, Alt ou Shift: aparece uma roda com os formatos. Nada é enviado para a internet.</p>
+<table>
+<tr><th>Arquivo</th><th>Converte para</th></tr>
+<tr><td>Imagens</td><td>JPG, PNG, BMP, GIF, TIFF, ICO e PDF, com redução de tamanho</td></tr>
+<tr><td>PDF</td><td>PNG ou JPG de cada página</td></tr>
+<tr><td>Vídeo</td><td>MP4, 720p, WMV, M4A, MP3 e WAV</td></tr>
+<tr><td>Áudio</td><td>MP3, M4A, WAV, FLAC e WMA</td></tr>
+<tr><td>Pastas e arquivos</td><td>ZIP, 7Z ou extrair</td></tr>
+<tr><td>Word, Excel e PowerPoint</td><td>Os formatos do Office, ODF, PDF e PNG por slide (com o Office instalado)</td></tr>
+</table>
+
+<h2 id="tails">Tails: janelas em blocos</h2>
+<p>Organiza as janelas de cada tela lado a lado, sem sobrepor, em 8 formas: Espiral, Colunas, Linhas, três tipos de pilha, Ultrawide e Grade. Arraste uma janela sobre outra para trocar. Tamanho da principal, espaços e margens são ajustáveis.</p>
+<table>
+<tr><th>Ação</th><th>Atalho</th></tr>
+<tr><td>Ligar ou desligar</td><td>Alt+Shift+T</td></tr>
+<tr><td>Fechar ou minimizar a janela</td><td>Alt+Q ou Alt+W</td></tr>
+<tr><td>Ir para outra janela</td><td>Alt+H, J, K ou L</td></tr>
+<tr><td>Mover a janela</td><td>Alt+Shift+H, J, K ou L</td></tr>
+<tr><td>Tornar principal</td><td>Alt+Shift+Enter</td></tr>
+<tr><td>Próxima forma</td><td>Alt+Shift+Espaço</td></tr>
+</table>
+<p class="dim">Todos os atalhos podem ser trocados.</p>
+
+<h2 id="estilos">Estilos e aparência</h2>
+<p>O fundo é escolhido separado para o dock, a barra e os painéis.</p>
+<ul>
+<li><strong>Liquid Glass:</strong> vidro com reflexo e luz na borda, com fosco, luz, reflexo e direção da luz ajustáveis. Funciona mesmo com a transparência do Windows desligada.</li>
+<li><strong>Vidro:</strong> desfoque do que está atrás.</li>
+<li><strong>Cute:</strong> vidro escuro com contorno macio em sete cores. No dock, há uma versão com um gatinho que passeia, dorme, brinca com uma bola de lã e pula para o monitor vizinho.</li>
+<li><strong>Cor sólida</strong> ou <strong>invisível</strong>.</li>
+<li><strong>Animações:</strong> minimizar até o ícone (Gênio ou Escala), janelas que saem do ícone e duração dos painéis de 0 a 400 ms.</li>
+<li><strong>Modo natal:</strong> Papai Noel na barra, touca no dock e neve.</li>
+</ul>
+
+<h2 id="jogo">Modo jogo</h2>
+<p>Com um jogo em tela cheia, dock e barra somem, o app fica com prioridade baixa e param os efeitos e as leituras em segundo plano. Tudo volta quando o jogo fecha. Dá para esconder só na tela do jogo e manter o lançador ou o conversor funcionando.</p>
+
+<h2 id="geral">Geral e backup</h2>
+<ul>
+<li>Idiomas: português, inglês, espanhol e chinês tradicional, ou o do Windows.</li>
+<li>Iniciar com o Windows e importar os apps fixados da barra do Windows.</li>
+<li>Backup em arquivo, para exportar e importar tudo depois de formatar o PC.</li>
+<li>Atualização pela Microsoft Store.</li>
+<li>Se o app travar, um vigia devolve a barra de tarefas do Windows.</li>
+</ul>
+
+<h2 id="internet">Internet e privacidade</h2>
+<p>O app não tem servidor próprio, anúncios nem coleta de uso. Seus dados ficam no PC. Ele só acessa a internet para o recurso que você usa:</p>
+<table>
+<tr><th>Recurso</th><th>Serviço</th></tr>
+<tr><td>Clima</td><td>Open-Meteo e, se ele falhar, MET Norway</td></tr>
+<tr><td>Letra da música</td><td>LRCLIB</td></tr>
+<tr><td>Bolsa</td><td>Yahoo Finance</td></tr>
+<tr><td>Em alta e jogos</td><td>Apple e Steam</td></tr>
+<tr><td>Conta Google</td><td>Google</td></tr>
+<tr><td>Pesquisa na web</td><td>O buscador escolhido</td></tr>
+<tr><td>Uso do Claude, Codex e Antigravity</td><td>O serviço de cada um</td></tr>
+</table>
+<p>Detalhes na <a href="dockproductivity-site/privacidade.html">Política de Privacidade</a>.</p>
+
+<h2 id="requisitos">Requisitos</h2>
+<ul>
+<li>Windows 11.</li>
+<li>O vidro usa os efeitos de transparência do Windows; sem eles, o app simula o Liquid Glass.</li>
+<li>Temperatura da CPU em processadores Ryzen com vídeo integrado; da GPU, em placas AMD Radeon e NVIDIA.</li>
+<li>Brilho em monitores que aceitam o controle pelo cabo.</li>
+<li>Conversão de documentos do Office com o Office instalado.</li>
+</ul>
 </main>
+
+<footer>
+<p>DockProductivity. Baseado no ArcDockWin (licença MIT).</p>
+<p><a href="dockproductivity-site/privacidade.html">Política de Privacidade</a> | <a href="dockproductivity-site/privacy.html" lang="en">Privacy Policy</a> | <a href="dockproductivity-site/">Página do app</a></p>
+</footer>
 </body>
 </html>
